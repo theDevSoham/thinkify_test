@@ -1,0 +1,8 @@
+{
+  "url": "/practice-test-login/",
+  "usernameInput": "#username",
+  "passwordInput": "#password",
+  "submitButton": "#submit",
+  "errorMessage": "#error",
+  "successHeading": "h1"
+}

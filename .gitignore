@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Cypress generated files and folders
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# Cypress configuration files containing sensitive data
+cypress.env.json
+
+# Log files
+*.log
+
+# Editor specific files
+.vscode/
+.idea/
+
+# Operating system specific files
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+build/
